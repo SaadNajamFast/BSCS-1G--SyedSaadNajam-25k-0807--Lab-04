@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main() {
+    int choice;
+
+    printf("Choose Pizza Size:\n");
+    printf("1. Small\n");
+    printf("2. Medium\n");
+    printf("3. Large\n");
+    printf("Enter your choice: ");
+    scanf("%d",&choice);
+
+    if(choice==1){
+        printf("You chose Small Pizza\n");
+    }
+    else if(choice==2){
+        printf("You chose Medium Pizza\n");
+    }
+    else if(choice==3){
+        printf("You chose Large Pizza\n");
+    }
+    else{
+        printf("Invalid size\n");
+    }
+
+    return 0;
+}
